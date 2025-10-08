@@ -1,0 +1,12 @@
+[
+  {"id":1, "nev":"Tanar1", "szak":"Matek"},
+  {"id":2, "nev":"Tanar2", "szak":"Angol"},
+  {"id":3, "nev":"Tanar3", "szak":"Info"},
+  {"id":4, "nev":"Tanar4", "szak":"Fizika"},
+  {"id":5, "nev":"Tanar5", "szak":"Tori"},
+  {"id":6, "nev":"Tanar6", "szak":"Foldrajz"},
+  {"id":7, "nev":"Tanar7", "szak":"Kem"},
+  {"id":8, "nev":"Tanar8", "szak":"Bio"},
+  {"id":9, "nev":"Tanar9", "szak":"Matek"},
+  {"id":10, "nev":"Tanar10", "szak":"Angol"}
+]
