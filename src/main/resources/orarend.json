@@ -1,12 +1,12 @@
 [
-  {"csoport":"9A","nap":1,"ora":1,"tantargy":{"nev":"Matek"},"tanar":{"id":1,"nev":"Tanar1","szak":"Matek"},"terem":{"id":1,"nev":"Terem1"}},
-  {"csoport":"9A","nap":1,"ora":2,"tantargy":{"nev":"Angol"},"tanar":{"id":2,"nev":"Tanar2","szak":"Angol"},"terem":{"id":2,"nev":"Terem2"}},
-  {"csoport":"9B","nap":1,"ora":1,"tantargy":{"nev":"Info"},"tanar":{"id":3,"nev":"Tanar3","szak":"Info"},"terem":{"id":3,"nev":"Terem3"}},
-  {"csoport":"9B","nap":1,"ora":2,"tantargy":{"nev":"Tori"},"tanar":{"id":4,"nev":"Tanar4","szak":"Tori"},"terem":{"id":4,"nev":"Terem4"}},
-  {"csoport":"10A","nap":2,"ora":1,"tantargy":{"nev":"Fizika"},"tanar":{"id":5,"nev":"Tanar5","szak":"Fizika"},"terem":{"id":5,"nev":"Terem5"}},
-  {"csoport":"10A","nap":2,"ora":2,"tantargy":{"nev":"Angol"},"tanar":{"id":6,"nev":"Tanar6","szak":"Angol"},"terem":{"id":6,"nev":"Terem6"}},
-  {"csoport":"11A","nap":3,"ora":3,"tantargy":{"nev":"Foldrajz"},"tanar":{"id":7,"nev":"Tanar7","szak":"Foldrajz"},"terem":{"id":7,"nev":"Terem7"}},
-  {"csoport":"12A","nap":4,"ora":1,"tantargy":{"nev":"Bio"},"tanar":{"id":8,"nev":"Tanar8","szak":"Bio"},"terem":{"id":8,"nev":"Terem8"}},
-  {"csoport":"13A","nap":5,"ora":2,"tantargy":{"nev":"Kem"},"tanar":{"id":9,"nev":"Tanar9","szak":"Kem"},"terem":{"id":9,"nev":"Terem9"}},
-  {"csoport":"13A","nap":5,"ora":3,"tantargy":{"nev":"Matek"},"tanar":{"id":10,"nev":"Tanar10","szak":"Matek"},"terem":{"id":10,"nev":"Terem10"}}
+  {"csoport":"9A","nap":1,"ora":1,"tantargy":{"nev":"Matek"},"tanar":{"id":1,"nev":"Andras Kovacs","szak":"Matek"},"terem":{"id":1,"nev":"Terem1"}},
+  {"csoport":"9A","nap":1,"ora":2,"tantargy":{"nev":"Angol"},"tanar":{"id":2,"nev":"Beata Nagy","szak":"Angol"},"terem":{"id":2,"nev":"Terem2"}},
+  {"csoport":"9B","nap":1,"ora":1,"tantargy":{"nev":"Info"},"tanar":{"id":3,"nev":"Csaba Kiss","szak":"Info"},"terem":{"id":3,"nev":"Terem3"}},
+  {"csoport":"9B","nap":1,"ora":2,"tantargy":{"nev":"Tori"},"tanar":{"id":4,"nev":"Dora Toth","szak":"Tori"},"terem":{"id":4,"nev":"Terem4"}},
+  {"csoport":"10A","nap":2,"ora":1,"tantargy":{"nev":"Fizika"},"tanar":{"id":5,"nev":"Ferenc Horvath","szak":"Fizika"},"terem":{"id":5,"nev":"Terem5"}},
+  {"csoport":"10A","nap":2,"ora":2,"tantargy":{"nev":"Angol"},"tanar":{"id":6,"nev":"Gergely Farkas","szak":"Angol"},"terem":{"id":6,"nev":"Terem6"}},
+  {"csoport":"11A","nap":3,"ora":3,"tantargy":{"nev":"Foldrajz"},"tanar":{"id":7,"nev":"Ildiko Balazs","szak":"Foldrajz"},"terem":{"id":7,"nev":"Terem7"}},
+  {"csoport":"12A","nap":4,"ora":1,"tantargy":{"nev":"Bio"},"tanar":{"id":8,"nev":"Krisztian Molnar","szak":"Bio"},"terem":{"id":8,"nev":"Terem8"}},
+  {"csoport":"13A","nap":5,"ora":2,"tantargy":{"nev":"Kem"},"tanar":{"id":9,"nev":"Nora Varga","szak":"Kem"},"terem":{"id":9,"nev":"Terem9"}},
+  {"csoport":"13A","nap":5,"ora":3,"tantargy":{"nev":"Matek"},"tanar":{"id":10,"nev":"Zoltan Simon","szak":"Matek"},"terem":{"id":10,"nev":"Terem10"}}
 ]

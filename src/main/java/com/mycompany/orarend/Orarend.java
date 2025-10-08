@@ -123,11 +123,11 @@ class Iskola {
         Type teremType = new TypeToken<ArrayList<Terem>>(){}.getType();
         termek = gson.fromJson(new InputStreamReader(getClass().getResourceAsStream("/termek.json")), teremType);
 
-        // Tantárgyak
+        // Tantargyak
         Type tantargyType = new TypeToken<ArrayList<Oratipus>>(){}.getType();
         tantargyak = gson.fromJson(new InputStreamReader(getClass().getResourceAsStream("/tantargyak.json")), tantargyType);
 
-        // Órarend
+        // Orarend
         Type oraType = new TypeToken<ArrayList<Ora>>(){}.getType();
         orarend = gson.fromJson(new InputStreamReader(getClass().getResourceAsStream("/orarend.json")), oraType);
     }
