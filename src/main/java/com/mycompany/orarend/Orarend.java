@@ -111,11 +111,11 @@ class Iskola {
     private void betoltAdatokat() {
         Gson gson = new Gson();
 
-        // Diákok
+        // Diakok
         Type diakType = new TypeToken<ArrayList<Diak>>(){}.getType();
         diakok = gson.fromJson(new InputStreamReader(getClass().getResourceAsStream("/diakok.json")), diakType);
 
-        // Tanárok
+        // Tanaok
         Type tanarType = new TypeToken<ArrayList<Tanar>>(){}.getType();
         tanarok = gson.fromJson(new InputStreamReader(getClass().getResourceAsStream("/tanarok.json")), tanarType);
 
